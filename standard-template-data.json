@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.25.0",
-    "generatedAt": "2026-12-26T07:50:52.480030618Z",
+    "version": "1.26.0",
+    "generatedAt": "2026-12-26T07:51:55.366868733Z",
     "templateType": "trip_a",
     "propertyId": "724c30ca-45f4-40c6-86ca-2c0251749e5a",
     "homepageId": "01a15716-527a-7897-8b2f-6fae34ba4a26"
@@ -1594,8 +1594,8 @@
                 "title": "",
                 "images": [
                   {
-                    "id": "01a15716-802b-7c9b-a34e-b3892e6d5bdb",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/layout_map_hero/1792462446258-bqatu3ncmj.webp",
+                    "id": "01a2b155-9200-722d-959b-4f863edccea0",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/layout_map_hero/1798271503558-g5jlr95kud.jpg",
                     "sortOrder": 0,
                     "description": "",
                     "isSelected": true,
@@ -1785,7 +1785,7 @@
             {
               "id": "01a2b154-b176-7e29-8318-5dd08d79f634",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_thumbnail/1798271439616-x0vcnwgdyk.jpg",
-              "sortOrder": 2,
+              "sortOrder": 0,
               "description": "",
               "isSelected": true,
               "blockId": "de95cdf8-8eab-4cf6-92df-482533ab852c",
@@ -1794,7 +1794,7 @@
             {
               "id": "01a2b154-b1ef-7e40-8c12-44baef2c6e78",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1798271439546-6h0kf9zed0.jpg",
-              "sortOrder": 11,
+              "sortOrder": 0,
               "description": "",
               "isSelected": true,
               "blockId": "de95cdf8-8eab-4cf6-92df-482533ab852c",
@@ -1803,7 +1803,7 @@
             {
               "id": "01a2b154-a851-727c-8979-1de015a2f783",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1798271439547-yb05ghbfao.JPG",
-              "sortOrder": 12,
+              "sortOrder": 1,
               "description": "",
               "isSelected": true,
               "blockId": "de95cdf8-8eab-4cf6-92df-482533ab852c",
@@ -1812,7 +1812,7 @@
             {
               "id": "01a2b154-ab10-77d7-ac90-b0548d5cbeca",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1798271439536-udhbxfi5y7.JPG",
-              "sortOrder": 13,
+              "sortOrder": 2,
               "description": "",
               "isSelected": true,
               "blockId": "de95cdf8-8eab-4cf6-92df-482533ab852c",
@@ -1821,7 +1821,7 @@
             {
               "id": "01a2b154-a4c5-79c8-9a64-98f5d0dc1c99",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1798271439550-ievup9x0c1.JPG",
-              "sortOrder": 14,
+              "sortOrder": 3,
               "description": "",
               "isSelected": true,
               "blockId": "de95cdf8-8eab-4cf6-92df-482533ab852c",
@@ -1830,7 +1830,7 @@
             {
               "id": "01a2b154-a639-7e8b-b14c-1771c18b5e8c",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1798271439541-minfajv2p3.JPG",
-              "sortOrder": 15,
+              "sortOrder": 4,
               "description": "",
               "isSelected": true,
               "blockId": "de95cdf8-8eab-4cf6-92df-482533ab852c",
@@ -1839,7 +1839,7 @@
             {
               "id": "01a2b154-a634-7261-a148-fd0856cc350a",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1798271439550-q4f9pprebw.JPG",
-              "sortOrder": 16,
+              "sortOrder": 5,
               "description": "",
               "isSelected": true,
               "blockId": "de95cdf8-8eab-4cf6-92df-482533ab852c",
@@ -1848,7 +1848,7 @@
             {
               "id": "01a2b154-a3c2-7092-8d04-1ac6d0969e1d",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1798271439602-m52ygszths.JPG",
-              "sortOrder": 17,
+              "sortOrder": 6,
               "description": "",
               "isSelected": true,
               "blockId": "de95cdf8-8eab-4cf6-92df-482533ab852c",
@@ -1857,7 +1857,7 @@
             {
               "id": "01a2b154-a3f8-762c-b5ec-33663440951b",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1798271439557-3zs4trynhq.JPG",
-              "sortOrder": 18,
+              "sortOrder": 7,
               "description": "",
               "isSelected": true,
               "blockId": "de95cdf8-8eab-4cf6-92df-482533ab852c",
@@ -1928,7 +1928,7 @@
             {
               "id": "01a2b154-ae95-7120-bd58-c4dfe827f68e",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_thumbnail/1798271439550-wmjh3s0edr.jpg",
-              "sortOrder": 3,
+              "sortOrder": 1,
               "description": "",
               "isSelected": true,
               "blockId": "a022cbd9-2540-4345-8a38-c06ef82921a3",
@@ -1937,7 +1937,7 @@
             {
               "id": "01a2b154-ad1a-7d79-8dcb-f4e38c0911da",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1798271439558-gbnxj4w2zn.jpg",
-              "sortOrder": 19,
+              "sortOrder": 8,
               "description": "",
               "isSelected": true,
               "blockId": "a022cbd9-2540-4345-8a38-c06ef82921a3",
@@ -1946,7 +1946,7 @@
             {
               "id": "01a2b154-aa51-7143-8849-3204ae02c872",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1798271439547-cd8kcv3kck.JPG",
-              "sortOrder": 20,
+              "sortOrder": 9,
               "description": "",
               "isSelected": true,
               "blockId": "a022cbd9-2540-4345-8a38-c06ef82921a3",
@@ -1955,7 +1955,7 @@
             {
               "id": "01a2b154-aa5f-7c4e-9531-0680a7722a6d",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1798271439603-pt5pu96tpl.JPG",
-              "sortOrder": 21,
+              "sortOrder": 10,
               "description": "",
               "isSelected": true,
               "blockId": "a022cbd9-2540-4345-8a38-c06ef82921a3",
@@ -1964,7 +1964,7 @@
             {
               "id": "01a2b154-a396-7549-b031-a98facaff66e",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1798271439557-4wl07m0sj1.JPG",
-              "sortOrder": 22,
+              "sortOrder": 11,
               "description": "",
               "isSelected": true,
               "blockId": "a022cbd9-2540-4345-8a38-c06ef82921a3",
@@ -1973,7 +1973,7 @@
             {
               "id": "01a2b154-a792-7555-8986-96fb56f64691",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1798271439612-t17wvhvoii.JPG",
-              "sortOrder": 23,
+              "sortOrder": 12,
               "description": "",
               "isSelected": true,
               "blockId": "a022cbd9-2540-4345-8a38-c06ef82921a3",
@@ -1982,7 +1982,7 @@
             {
               "id": "01a2b154-a3c7-78dc-97ff-82199b84dba1",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1798271439559-e7ybvcohtl.JPG",
-              "sortOrder": 24,
+              "sortOrder": 13,
               "description": "",
               "isSelected": true,
               "blockId": "a022cbd9-2540-4345-8a38-c06ef82921a3",
@@ -1991,7 +1991,7 @@
             {
               "id": "01a2b154-a634-7a36-b4ae-1634f83b7d2d",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1798271439635-ddewhu82u2.JPG",
-              "sortOrder": 25,
+              "sortOrder": 14,
               "description": "",
               "isSelected": true,
               "blockId": "a022cbd9-2540-4345-8a38-c06ef82921a3",
@@ -2062,7 +2062,7 @@
             {
               "id": "01a2b154-ac2b-7edd-9b63-d7be7c6f63b0",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_thumbnail/1798271439550-ijysbjv3m5.jpg",
-              "sortOrder": 4,
+              "sortOrder": 2,
               "description": "",
               "isSelected": true,
               "blockId": "d64372db-1136-4f38-9447-a818170c6673",
@@ -2071,7 +2071,7 @@
             {
               "id": "01a2b154-ab13-7267-bd13-158492d050a1",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1798271439634-qfsy9c07zc.jpg",
-              "sortOrder": 26,
+              "sortOrder": 15,
               "description": "",
               "isSelected": true,
               "blockId": "d64372db-1136-4f38-9447-a818170c6673",
@@ -2080,7 +2080,7 @@
             {
               "id": "01a2b154-a78d-729a-9d14-108c54711255",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1798271439633-qwxhidznpp.JPG",
-              "sortOrder": 27,
+              "sortOrder": 16,
               "description": "",
               "isSelected": true,
               "blockId": "d64372db-1136-4f38-9447-a818170c6673",
@@ -2089,7 +2089,7 @@
             {
               "id": "01a2b154-aa8e-7335-9463-3a0bc432b83c",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1798271439624-4vimrex8nh.JPG",
-              "sortOrder": 28,
+              "sortOrder": 17,
               "description": "",
               "isSelected": true,
               "blockId": "d64372db-1136-4f38-9447-a818170c6673",
@@ -2098,7 +2098,7 @@
             {
               "id": "01a2b154-a792-7d58-96b9-83e7b7cdb2e7",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1798271439551-gmi4bcrnt8.JPG",
-              "sortOrder": 29,
+              "sortOrder": 18,
               "description": "",
               "isSelected": true,
               "blockId": "d64372db-1136-4f38-9447-a818170c6673",
@@ -2107,7 +2107,7 @@
             {
               "id": "01a2b154-a3ab-7437-89f3-f768d5c8bf71",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1798271439605-h9e75rbl62.JPG",
-              "sortOrder": 30,
+              "sortOrder": 19,
               "description": "",
               "isSelected": true,
               "blockId": "d64372db-1136-4f38-9447-a818170c6673",
@@ -2116,7 +2116,7 @@
             {
               "id": "01a2b154-aa58-79b4-a56c-e202fdf1675b",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1798271439559-op9jg8mp2a.JPG",
-              "sortOrder": 31,
+              "sortOrder": 20,
               "description": "",
               "isSelected": true,
               "blockId": "d64372db-1136-4f38-9447-a818170c6673",
@@ -2187,7 +2187,7 @@
             {
               "id": "01a15716-8125-701d-be2a-73114b7c2a3d",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_thumbnail/1792462448097-iiy2enbti7.webp",
-              "sortOrder": 0,
+              "sortOrder": 3,
               "description": "",
               "isSelected": true,
               "blockId": "f0273c4c-24a4-4324-ab94-34bb949044e8",
@@ -2196,7 +2196,7 @@
             {
               "id": "01a2b154-ab12-71a9-bf93-9232e39d0011",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1798271439607-6su8g8nxjf.webp",
-              "sortOrder": 32,
+              "sortOrder": 21,
               "description": "",
               "isSelected": true,
               "blockId": "f0273c4c-24a4-4324-ab94-34bb949044e8",
@@ -2205,7 +2205,7 @@
             {
               "id": "01a2b154-aa56-7fca-af12-a73797be008a",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1798271439563-nqdetxkga5.webp",
-              "sortOrder": 33,
+              "sortOrder": 22,
               "description": "",
               "isSelected": true,
               "blockId": "f0273c4c-24a4-4324-ab94-34bb949044e8",
@@ -2214,7 +2214,7 @@
             {
               "id": "01a2b154-ab11-74b2-8cd1-b62035ceecf5",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1798271439638-3j1dd179j0.webp",
-              "sortOrder": 34,
+              "sortOrder": 23,
               "description": "",
               "isSelected": true,
               "blockId": "f0273c4c-24a4-4324-ab94-34bb949044e8",
@@ -2223,7 +2223,7 @@
             {
               "id": "01a2b154-a450-78c1-b8ff-af0c50c6fcf4",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1798271439635-0d8qara1ve.webp",
-              "sortOrder": 35,
+              "sortOrder": 24,
               "description": "",
               "isSelected": true,
               "blockId": "f0273c4c-24a4-4324-ab94-34bb949044e8",
@@ -2232,7 +2232,7 @@
             {
               "id": "01a2b154-aa60-7b32-8634-8d297edf88ca",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1798271439614-5kkcodrdhu.webp",
-              "sortOrder": 36,
+              "sortOrder": 25,
               "description": "",
               "isSelected": true,
               "blockId": "f0273c4c-24a4-4324-ab94-34bb949044e8",
@@ -2241,7 +2241,7 @@
             {
               "id": "01a2b154-a384-7ebb-bad6-cac4b4b33850",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1798271439633-fll70f8yux.webp",
-              "sortOrder": 37,
+              "sortOrder": 26,
               "description": "",
               "isSelected": true,
               "blockId": "f0273c4c-24a4-4324-ab94-34bb949044e8",
@@ -2250,7 +2250,7 @@
             {
               "id": "01a2b154-a3d0-718e-a0cf-115b6ca02ea8",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1798271439638-0a000r2knh.webp",
-              "sortOrder": 38,
+              "sortOrder": 27,
               "description": "",
               "isSelected": true,
               "blockId": "f0273c4c-24a4-4324-ab94-34bb949044e8",
@@ -2259,7 +2259,7 @@
             {
               "id": "01a2b154-a4f8-720c-9596-d48d4f05ec77",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1798271439621-ox33myt4d7.webp",
-              "sortOrder": 39,
+              "sortOrder": 28,
               "description": "",
               "isSelected": true,
               "blockId": "f0273c4c-24a4-4324-ab94-34bb949044e8",
@@ -2276,7 +2276,7 @@
             {
               "id": "01a15716-81e4-7e82-a069-98e9f933b2bf",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_thumbnail/1792462448702-h6ocn6td73.webp",
-              "sortOrder": 1,
+              "sortOrder": 4,
               "description": "",
               "isSelected": true,
               "blockId": "2ec3b3ba-8908-4354-98e6-df97b4ec96cd",
@@ -2285,7 +2285,7 @@
             {
               "id": "01a15716-81e6-73f1-9b0e-8d65271b7f75",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1792462448723-4mfhqi9is1.webp",
-              "sortOrder": 0,
+              "sortOrder": 29,
               "description": "room_parallax:0",
               "isSelected": true,
               "blockId": "2ec3b3ba-8908-4354-98e6-df97b4ec96cd",
@@ -2294,7 +2294,7 @@
             {
               "id": "01a15716-81e8-7993-acc0-c782ccf31578",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1792462448904-wt8kzv2gyb.webp",
-              "sortOrder": 1,
+              "sortOrder": 30,
               "description": "room_bnr1:0",
               "isSelected": true,
               "blockId": "2ec3b3ba-8908-4354-98e6-df97b4ec96cd",
@@ -2303,7 +2303,7 @@
             {
               "id": "01a15716-81e5-75cf-9a2d-938ba8b02a39",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1792462449044-qxb9pjnkei.webp",
-              "sortOrder": 2,
+              "sortOrder": 31,
               "description": "room_bnr1:1",
               "isSelected": true,
               "blockId": "2ec3b3ba-8908-4354-98e6-df97b4ec96cd",
@@ -2312,7 +2312,7 @@
             {
               "id": "01a15716-81df-76df-a133-fde878f39133",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1792462449093-zq9l8sbn9h.webp",
-              "sortOrder": 3,
+              "sortOrder": 32,
               "description": "",
               "isSelected": true,
               "blockId": "2ec3b3ba-8908-4354-98e6-df97b4ec96cd",
@@ -2321,7 +2321,7 @@
             {
               "id": "01a15716-81f8-7cbd-b507-0a50d5955ea5",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1792462449244-osfyhiu3xb.webp",
-              "sortOrder": 4,
+              "sortOrder": 33,
               "description": "room_bnr2:0",
               "isSelected": true,
               "blockId": "2ec3b3ba-8908-4354-98e6-df97b4ec96cd",
@@ -2330,7 +2330,7 @@
             {
               "id": "01a15716-8202-749a-9213-807e1fa3fe44",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1792462449452-n3bpbewkbi.webp",
-              "sortOrder": 5,
+              "sortOrder": 34,
               "description": "",
               "isSelected": true,
               "blockId": "2ec3b3ba-8908-4354-98e6-df97b4ec96cd",
@@ -2339,7 +2339,7 @@
             {
               "id": "01a15716-820a-7e88-bc25-483632ca3e7f",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1792462449462-i61r2ac9km.webp",
-              "sortOrder": 6,
+              "sortOrder": 35,
               "description": "",
               "isSelected": true,
               "blockId": "2ec3b3ba-8908-4354-98e6-df97b4ec96cd",
@@ -2348,7 +2348,7 @@
             {
               "id": "01a15716-820a-7bd0-912e-d6133a70531d",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1792462449612-mf2ay4d2l9.webp",
-              "sortOrder": 7,
+              "sortOrder": 36,
               "description": "room_bnr2:1",
               "isSelected": true,
               "blockId": "2ec3b3ba-8908-4354-98e6-df97b4ec96cd",
@@ -2357,7 +2357,7 @@
             {
               "id": "01a15716-8209-7f34-a3c2-9e465d22ac24",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1792462449726-fz0e8ieokc.webp",
-              "sortOrder": 8,
+              "sortOrder": 37,
               "description": "",
               "isSelected": true,
               "blockId": "2ec3b3ba-8908-4354-98e6-df97b4ec96cd",
@@ -2366,7 +2366,7 @@
             {
               "id": "01a15716-820c-7ba8-b3d0-0bcc3fa417b1",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1792462449758-x1fq9ye5yg.webp",
-              "sortOrder": 9,
+              "sortOrder": 38,
               "description": "",
               "isSelected": true,
               "blockId": "2ec3b3ba-8908-4354-98e6-df97b4ec96cd",
@@ -2375,7 +2375,7 @@
             {
               "id": "01a15716-821c-79c1-b99f-2c6ca2fb07b0",
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a15716-527a-7897-8b2f-6fae34ba4a26/roomtype_interior/1792462449818-omj8gon2uk.webp",
-              "sortOrder": 10,
+              "sortOrder": 39,
               "description": "room_wide:0",
               "isSelected": true,
               "blockId": "2ec3b3ba-8908-4354-98e6-df97b4ec96cd",
